@@ -1,0 +1,21 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'landing.css' %}">
+
+<!--navigation bar-->
+<nav>
+    <div class="nav">
+        <ul>
+            <li><a href="{% url 'app3_intro' %}">About</a>
+            <li><a href="{% url 'app4_partnership' %}">Partnership</a>
+            <li><a href="{% url 'app5_post' %}">Post</a>
+            <li><a href="{% url 'app6_sponsorship' %}">Sponsorship</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!--contents-->
+<body>
+    <div class="landingtest">
+        <h1>app1_landing test</h1>
+    </div>
+</body>
