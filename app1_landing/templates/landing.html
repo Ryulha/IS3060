@@ -1,14 +1,24 @@
+
 {% load static %}
 <link rel="stylesheet" href="{% static 'landing.css' %}">
+
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>BrandBridge | Connect Brands and Consumers</title>
+    </head>
+</html>
 
 <!--navigation bar-->
 <nav>
     <div class="nav">
         <ul>
             <li><a href="{% url 'app3_intro' %}">About</a>
-            <li><a href="{% url 'app4_partnership' %}">Partnership</a>
-            <li><a href="{% url 'app5_post' %}">Post</a>
-            <li><a href="{% url 'app6_sponsorship' %}">Sponsorship</a></li>
+            <li><a href="{% url 'app4_partnership' %}">Partnerships</a>
+            <li><a href="{% url 'app5_post' %}">Blog Post</a>
+            <li><a href="{% url 'app6_sponsorship' %}">Sponsorship Inquiry</a></li>
         </ul>
     </div>
 </nav>
@@ -16,6 +26,43 @@
 <!--contents-->
 <body>
     <div class="landingtest">
-        <h1>app1_landing test</h1>
+        <h1>Welcome to BrandBridge</h1>
+        <h2>From Brands to Hands, Making Connections Count.</h2>
+    </div>
+    <div class="introduction">
+        <h3>Introduction to BrandBridge</h3>
+        <h4>At Brand Bridge, we specialize in connecting innovative businesses with discerning consumers through compelling storytelling and targeted collaboration.<br>
+            Our blog serves as a dynamic platform where startups and small-to-medium enterprises (SMEs) can showcase their products<br>
+            while providing consumers with authentic recommendations that inspire trust and engagement.</h4>
+    </div>
+    <div class="mission statement">
+        <h3>Mission Statement</h3>
+        <h4>At Brand Bridge, our mission is to empower businesses and consumers by fostering authentic connections<br>
+            through meaningful storytelling and trusted collaborations. We strive to<br>
+            provide a platform where innovative brands can share their vision and consumers can discover products and services that enrich their lives.<br> 
+            By bridging the gap between creativity and trust, we aim to inspire growth, build community, and drive impactful engagement<br> 
+            in the ever-evolving digital marketplace.
+        </h4>
+    </div>
+    <div class="feature 1">
+        <h2>What We Do</h2>
+        <h3>Sponsored Content Creation</h3>
+        <h4>Partnering with businesses to craft engaging, advertisement-style blog posts<br>
+            that introduce their products in a relatable and informative way.</h4>
+    </div>
+    <div class="feature 2">
+        <h3>Consumer-Brand Connection</h3>
+        <h4>Acting as the bridge that links companies to consumers, we ensure that our audience<br>
+            gets access to trustworthy reviews, trends, and insights.</h4>
+    </div>
+    <div class="feature 3">
+        <h3>Diverse Categories</h3>
+        <h4>From beauty and health to travel and home appliances, our curated content spans across<br>
+            multiple categories, catering to the needs and interests of various audiences.</h4>
+
     </div>
 </body>
+
+
+
+
