@@ -1,4 +1,4 @@
-
+{% include 'header.html' %}
 {% load static %}
 <link rel="stylesheet" href="{% static 'landing.css' %}">
 
@@ -11,17 +11,6 @@
     </head>
 </html>
 
-<!--navigation bar-->
-<nav>
-    <div class="nav">
-        <ul>
-            <li><a href="{% url 'app3_intro' %}">About</a>
-            <li><a href="{% url 'app4_partnership' %}">Partnerships</a>
-            <li><a href="{% url 'app5_post' %}">Blog Post</a>
-            <li><a href="{% url 'app6_sponsorship' %}">Sponsorship Inquiry</a></li>
-        </ul>
-    </div>
-</nav>
 
 <!--contents-->
 <body>
