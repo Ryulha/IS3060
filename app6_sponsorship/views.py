@@ -4,5 +4,5 @@ from django.template import loader
 
 
 # Create your views here.
-def app6_sponsorship(request):
+def sponsorship(request):
     return render(request, 'sponsorship.html')

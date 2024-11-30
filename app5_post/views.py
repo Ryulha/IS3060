@@ -4,5 +4,5 @@ from django.template import loader
 
 
 # Create your views here.
-def app5_post(request):
+def post(request):
     return render(request, 'post.html')
