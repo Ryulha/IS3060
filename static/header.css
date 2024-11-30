@@ -1,4 +1,52 @@
-/*login button*/
+/*login bar*/
+.bar {
+    width: 100%;
+    height: 30px;
+    background-color: white;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    position: fixed;
+}
+
+.bar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: right;
+    margin-top: 5px;
+}
+
+.bar ul a {
+    color: rgb(56, 56, 56);
+    font-size: 15px;
+    font-weight: 200;
+    text-align: right;
+    margin-right: 20px;
+    text-decoration: none;
+}
+
+.divline {
+    background-color: gainsboro;
+    height: 1px;
+    width: 100%;
+    margin-top: 5px;
+    padding: 0;
+}
+
+/*logo*/
+.logo {
+    display: block;
+    margin: auto;
+    margin-top: 40px;
+    margin-bottom: 0px;
+    text-align: center;
+}
+
+.logo img {
+    width: 200px;
+    height: auto;
+}
 
 /* navigation bar*/
 .nav {
@@ -23,7 +71,7 @@
 
 .nav ul li a {
     color: white;
-    padding: 14px 40px;
+    padding: 14px 50px;
     text-decoration: none;
     font-size: 18px;
     display: inline-block;

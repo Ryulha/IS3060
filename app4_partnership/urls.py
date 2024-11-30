@@ -3,5 +3,5 @@ from . import views
 
 
 urlpatterns = [
-    path('app4_partnership/', views.app4_partnership, name = 'app4_partnership')
+    path('partnership/', views.partnership, name = 'partnership')
 ]

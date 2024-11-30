@@ -5,25 +5,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/static/header.css?{% now "U" %}"/>
+    <link rel="stylesheet" href="/static/header.css?{% now "U" %}/>
 </head>
 
 <body>
 <html>
-    <link rel="stylesheet" href="{% static 'header.css' %}" class="logo">
+    <link rel="stylesheet" href="{% static 'header.css' %}">
     
-    <a href= "{% url 'app1_landing' %}">        
-        <img src= "{% static 'img/bb_logo.png' %}" style="display:block;margin:20px auto;width:200px;height:auto;text-align:center;">
-    </a>
+    <div class ="bar">
+        <ul>
+            <a href="{% url 'landing' %}">Home</a>
+            <a href="{% url 'login' %}">Login</a>
+            <a href="{% url 'signup' %}">Sign Up</a>
+        </ul>
+        <div class="divline"></div>
+    </div>
+
+    <div class="logo">
+        <a href= "{% url 'landing' %}">        
+            <img src= "{% static 'img/bb_logo.png' %}"> 
+        </a>
+    </div>
 
     <nav>
         <div class="nav">
             <ul>
-                <li><a href="{% url 'app1_landing' %}">Home</a>
-                <li><a href="{% url 'app3_intro' %}">About</a>
-                <li><a href="{% url 'app4_partnership' %}">Partnerships</a>
-                <li><a href="{% url 'app5_post' %}">Blog</a>
-                <li><a href="{% url 'app6_sponsorship' %}">Contact</a></li>
+                <li><a href="{% url 'intro' %}">About</a>
+                <li><a href="{% url 'partnership' %}">Partnerships</a>
+                <li><a href="{% url 'post' %}">Blog</a>
+                <li><a href="{% url 'sponsorship' %}">Contact</a></li>
             </ul>
         </div>
     </nav>
