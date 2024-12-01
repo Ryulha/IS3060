@@ -1,0 +1,61 @@
+{% include 'header.html' %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'signup.css' %}">
+
+{% block extra-head %}
+    <style>
+    .nav {
+        display: none;
+    }
+    </style>
+{% endblock %}
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>LoginPage-BrandBridge</title>
+    </head>
+</html>
+
+{% block content %}
+    <div class="container">
+        <div class="form">
+            <div class = "title">Sign Up</div>
+            <div class = "line"></div>
+            <form method="post">
+                {% csrf_token %}
+                <div class="form">
+                    <div class="wrapper">
+                        <label for="username">Username</label>
+                        <input type="text" placeholder="Enter Username">
+                    </div>
+                    <div class="wrapper">
+                        <label for="firstname">First Name</label>
+                        <input type="text" placeholder="Enter First Name">
+                    </div>
+                    <div class="wrapper">
+                        <label for="lastname">Last Name</label>
+                        <input type="text" placeholder="Enter Last Name">
+                    </div>
+                    <div class="wrapper">
+                        <label for="email">Email</label>
+                        <input type="text" placeholder="Enter Email">
+                    </div>
+                    <div class="wrapper">
+                        <label for="password">Password</label>
+                        <input type="password" placeholder="Enter Password">
+                    </div>
+                    <div class="wrapper">
+                        <label for="password">Password Confirmation</label>
+                        <input type="password" placeholder="Confirm Password">
+                    </div>
+                    <div class="signup_wrapper">
+                        <button type="submit" class="signup_button">Sign Up</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</form>
+{% endblock content %}
