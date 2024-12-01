@@ -2,6 +2,14 @@
 {% load static %}
 <link rel="stylesheet" href="{% static 'login.css' %}">
 
+{% block extra-head %}
+    <style>
+    .nav {
+        display: none;
+    }
+    </style>
+{% endblock %}
+
 <html lang="en">
     <head>
         <meta charset="UTF-8">
@@ -10,8 +18,33 @@
     </head>
 </html>
 
-<body>
-    <div class="logintest">
-        <h1>app2_login test</h1>
+
+{% block content %}
+    <div class="container">
+        <div class="form">
+            <div class = "title">Login</div>
+            <div class = "line"></div>
+            <form method="post">
+                <div class="wrapper">
+                    <div class="form">
+                        <div class="wrapper">
+                            <label for="username">Username</label>
+                            <input type="text" id="username" placeholder="Enter Username">
+                        </div>
+                        <div class="wrapper">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" placeholder="Enter Password">
+                        </div>
+                        <div class="loginwrapper">
+                            <button type="submit" class="loginbutton">Login</button>
+                        </div>
+                        <div class="signup">
+                            <h2>Don't have an account? <a href="/signup">Create an account</a>.</h2>
+                        </div>
+                    </div>
+                    {% csrf_token %}
+                </div>
+            </form>
+        </div>
     </div>
-</body>
+{% endblock content %}
