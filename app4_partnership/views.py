@@ -4,5 +4,5 @@ from django.template import loader
 
 
 # Create your views here.
-def app4_partnership(request):
+def partnership(request):
     return render(request, 'partnership.html')

@@ -4,5 +4,5 @@ from django.template import loader
 
 
 # Create your views here.
-def app1_landing(request):
+def landing(request):
     return render(request,'landing.html')
