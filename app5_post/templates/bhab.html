@@ -1,0 +1,86 @@
+{% include 'header.html' %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'content.css' %}">
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>All Posts-BrandBridge</title>
+    </head>
+</html>
+
+<body>
+    <div class="postbar">
+        <ul>
+            <li><a href="{% url 'post' %}">All</a></li>
+            <li><a>|</a></li>
+            <li><a href="{% url 'accomodation' %}">Accomodation</a></li>
+            <li><a>|</a></li>
+            <li><a href="{% url 'beauty' %}">Beauty</a></li>
+        </ul>
+    </div>
+    <div class="title">
+        <h1>Slow Chaga Radiance Firming Face & Eye Serum by BHAB</h1>
+        <h2>Decmeber 6, 2024</h2>
+        <div class="titleline"></div>
+    </div>
+    <div class= "contentcontainer">
+        <div class= "content">
+            <img src="{% static 'img/bhabrev.png' %}">
+            <h4>If you’re looking for a skincare product that blends the power of 
+                nature with innovative formulation, the Slow Chaga Radiance Firming Face 
+                & Eye Serum by BHAB is a must-try. This multi-functional serum has earned 
+                a permanent spot in my routine for its incredible benefits targeting both 
+                the face and eye areas.</h4>
+            <h3>🌟 Packaging and Texture</h3>
+            <h4>The product comes in a sleek and practical pump bottle, ensuring hygiene 
+                and precise application. The texture is lightweight yet hydrating—neither 
+                too runny nor too heavy—making it perfect for layering under makeup or other 
+                skincare products. It absorbs quickly into the skin without leaving any 
+                sticky or greasy residue.</h4>
+            <h3>🌟 Key Ingredients</h3>
+            <h4>The star ingredient here is Chaga Mushroom, known for its powerful 
+                antioxidant properties. It fights free radicals, reduces inflammation, 
+                and promotes skin elasticity. Combined with hydrating and brightening 
+                agents, this serum works to enhance skin radiance, plumpness, and firmness 
+                while addressing fine lines and dark circles around the eyes.</h4>
+            <h3>🌟 Performance</h3>
+            <h4>After two weeks of consistent use, I noticed significant improvements 
+                in my skin’s texture and tone. The under-eye area appeared brighter and 
+                less puffy, and the fine lines softened considerably. My skin felt firmer 
+                yet supple, with a healthy glow. The serum delivers exactly what it 
+                promises: radiance and firmness.</h4>
+            <h3>🌟 Who Is It For?</h3>
+            <h4>This serum is perfect for anyone looking to improve skin elasticity, 
+                reduce dullness, or hydrate dry areas—especially around the eyes. Its 
+                gentle formula makes it suitable even for those with sensitive skin.</h4>
+            <h3>🌟 Pros</h3>
+            <h4>- Lightweight, non-sticky formula<br>
+                - Packed with natural, antioxidant-rich ingredients<br>
+                - Noticeable improvement in brightness and elasticity<br>
+                - Designed for both face and eye areas</h4>
+            <h3>🌟 Cons</h3>
+            <h4>- lightly expensive compared to similar products, but worth the investment<br>
+                - Results require consistent use</h4>
+            <h3>🌟 Final Thoughts</h3>
+            <h4>The Slow Chaga Radiance Firming Face & Eye Serum by BHAB is a standout 
+                product for anyone wanting radiant, firm, and youthful-looking skin. 
+                Whether you're tackling early signs of aging or simply want to boost your 
+                skin’s glow, this serum is a solid choice. With its effective ingredients 
+                and visible results, it’s no wonder BHAB is becoming a trusted name in skincare.</h4>
+            <h3>⭐ Rating: 4.8/5</h3>
+            <h4>Highly recommended for those seeking a radiant and rejuvenated complexion!</h4>
+        </div>
+        <div class="titleline"></div>
+        <div class= "reaction">
+            <div class= "comment">
+                <a>Comments</a>
+            </div>
+            <div class= "like">
+                <input type="checkbox" id="heart" class="heart-checkbox" />
+                <label for="heart" class="heart-icon"></label>
+            </div>
+        </div>
+    </div>
+</body>

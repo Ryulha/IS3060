@@ -1,0 +1,75 @@
+{% include 'header.html' %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'content.css' %}">
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>All Posts-BrandBridge</title>
+    </head>
+</html>
+
+<body>
+    <div class="postbar">
+        <ul>
+            <li><a href="{% url 'post' %}">All</a></li>
+            <li><a>|</a></li>
+            <li><a href="{% url 'accomodation' %}">Accomodation</a></li>
+            <li><a>|</a></li>
+            <li><a href="{% url 'beauty' %}">Beauty</a></li>
+        </ul>
+    </div>
+    <div class="title">
+        <h1>The Perfect Balance of Comfort and Convenience</h1>
+        <h2>Decmeber 10, 2024</h2>
+        <div class="titleline"></div>
+    </div>
+    <div class= "contentcontainer">
+        <div class= "content">
+            <img src="{% static 'img/ninetreehotel.png' %}">
+            <h4>Seoul, a city of vibrant culture, delicious cuisine, and bustling energy, 
+                was my recent travel destination, and choosing the right place to stay was 
+                a crucial part of the experience. After some research, I decided on Nine Tree 
+                Hotel, and I must say, it turned out to be an excellent decision.</h4>
+            <h3>Comfort and Cleanliness</h3>
+            <h4>One of the first things I noticed upon entering the hotel was how 
+                immaculately clean the rooms were. From the fresh linens to the spotless 
+                bathroom, it was clear that attention to detail is a top priority at Nine Tree. The layout of the room was thoughtful and efficient, making it not only a place to rest but also a comfortable spot to relax after a day of exploring Seoul.</h4>
+            <h3>Exceptional Service</h3>
+            <h4>The staff at Nine Tree Hotel deserve a special mention. They were consistently 
+                friendly and professional, always ready to assist with a smile. Whether it was 
+                helping with directions to a nearby attraction or offering tips on where to 
+                find the best local food, their support made my stay even more enjoyable.</h4>
+            <h3>Perfect Location</h3>
+            <h4>The hotel's location is undoubtedly one of its standout features. Situated 
+                in the heart of Seoul, it’s just a short walk away from some of the city's 
+                most popular attractions, including shopping districts, cultural sites, and 
+                vibrant neighborhoods. The ease of access to public transportation also made 
+                getting around the city a breeze.</h4>
+            <h3>Ideal for Business or Leisure</h3>
+            <h4>Whether you’re in Seoul for business or leisure, Nine Tree Hotel is a reliable 
+                choice. Its serene atmosphere provides the perfect respite from the city's 
+                hustle and bustle. For business travelers, the hotel offers all the essential 
+                amenities to ensure a smooth and productive stay.</h4>
+            <h3>Final Thoughts</h3>
+            <h4>My stay at Nine Tree Hotel added an extra layer of comfort and convenience 
+                to my Seoul trip. From the clean and cozy rooms to the outstanding service 
+                and unbeatable location, it’s a hotel that delivers on every front. If you’re 
+                planning a trip to Seoul, I wholeheartedly recommend giving Nine Tree Hotel a 
+                try—you won’t be disappointed!<br>Seoul has so much to offer, and having a 
+                dependable place to stay, like Nine Tree Hotel, can make all the difference 
+                in your journey.</h4>
+        </div>
+        <div class="titleline"></div>
+        <div class= "reaction">
+            <div class= "comment">
+                <a>Comments</a>
+            </div>
+            <div class= "like">
+                <input type="checkbox" id="heart" class="heart-checkbox" />
+                <label for="heart" class="heart-icon"></label>
+            </div>
+        </div>
+    </div>
+</body>

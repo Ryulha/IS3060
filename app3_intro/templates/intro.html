@@ -1,7 +1,7 @@
 {% include 'header.html' %}
 {% load static %}
 <link rel="stylesheet" href="{% static 'intro.css' %}">
-
+<link rel="stylesheet" href="/static/intro.css?{% now "U" %}"/>
 <html lang="en">
     <head>
         <meta charset="UTF-8">
@@ -10,52 +10,78 @@
 
 <body>
     <div class="introtitle">
-        <h1>BrandBridge</h1>
-        <h2>BrandBridge, From Brands to Hands, Making Connections Count</h2>
-    </div>
-    <div class="greeting">
-        <h7>At Brand Bridge, we believe in connecting consumers with the very best products and services
-            <br>that can enhance their lives. As a business dedicated to creating meaningful partnerships, our
-            <br>mission is simple: to bridge the gap between startups, small businesses, and consumers. By
-            <br>bringing together companies and their target audiences through impactful collaborations, we
-            <br>help businesses grow while offering our customers access to products that improve theireveryday lives.
-            <br><br>We carefully select each of our partners, ensuring that every product featured on our platform is
-            <br>of the highest quality. From cosmetics to travel accommodations, we aim to provide a space
-            <br>where trust and innovation meet. Our vision is to build a community where both businesses and
-            <br>consumers can thrive together.
-            <br><br>Thank you for being a part of our journey. We are excited to continue building connections and 
-            <br>offering great opportunities for all.
-            <br><br>Warm regards,
-            <br>[CEO Name]
-            <br>Brand Bridge
-
-        </h7>
-
-    <div class="mission statement">
-        <h3>Mission Statement</h3>
-        <h4>"At Brand Bridge, our mission is to connect businesses and consumers through trusted<br>
-            partnerships and impactful storytelling. We aim to create a platform where innovative brands can<br>
-            showcase their products, and consumers can discover solutions that enhance their lives. By<br> 
-            bridging creativity and trust, we inspire growth and foster meaningful connections in the digital world."
-        </h4>
-    </div>
-    <div class="feature 1">
-        <h3>We Provide</h3>
-        <h4>1. Sponsored Content Creation</h4>
-        <h7>Partnering with businesses to craft engaging, advertisement-style blog posts<br>
-            that introduce their products in a relatable and informative way.</h7>
-    </div>
-    <div class="feature 2">
-        <h3>2. Consumer-Brand Connection</h3>
-        <h7>Acting as the bridge that links companies to consumers, we ensure that our audience<br>
-            gets access to trustworthy reviews, trends, and insights.</h7>
-    </div>
-    <div class="feature 3">
-        <h3>3. Diverse Categories</h3>
-        <h7>From beauty and health to travel and home appliances, our curated content spans across<br>
-            multiple categories, catering to the needs and interests of various audiences.</h7>
-    </div>
-    <div>
-        <h3>Join Our Partnerships</h3>
+        <div class="br1">
         </div>
+        <div class="br2">
+            <h2>BrandBridge,</h2>
+            <p>From Brands to Hands, Making Connections Count</p>
+        </div>
+    </div>
+    <br><br><br><br><br>
+    <div class="greeting">
+        <div class="Hello">
+            <h7>At Brand Bridge, we believe in connecting consumers with the very best products and services
+            that can enhance their lives. As a business dedicated to creating meaningful partnerships, our
+            mission is simple: to bridge the gap between startups, small businesses, and consumers. By
+            bringing together companies and their target audiences through impactful collaborations, we
+            help businesses grow while offering our customers access to products that improve theireveryday lives.
+            <br><br>We carefully select each of our partners, ensuring that every product featured on our platform is
+            of the highest quality. From cosmetics to travel accommodations, we aim to provide a space
+            where trust and innovation meet. Our vision is to build a community where both businesses and
+            <br><br>Thank you for being a part of our journey. We are excited to continue building connections and 
+            offering great opportunities for all.
+            <br><br>Warm regards,
+            <br>Ryulha Kong | CEO of Brand Bridge</h7>
+        </div>
+        <div class="helloimg"></div>
+    </div>
+    <br><br><br><br><br><br><br><br><br><br>
+
+    <div class="missionstatement">
+        <div class="mission">
+            <h3><br><br>Mission Statement</h3>
+        </div>
+        <div class="statement">
+            <p>"Our mission is to empower businesses and consumers by fostering authentic 
+                <br>connections through meaningful storytelling and trusted collaborations. We strive to provide a platform where innovative brands can share their vision 
+                <br>and consumers can discover products and services that enrich their lives. By bridging the gap between creativity and trust, 
+                <br>we aim to inspire growth, build community, and drive impactful engagement in the ever-evolving digital marketplace."</p>
+        </div>
+    </div>
+    <br><br><br><br>
+    <div class="services">
+        <h3>Services</h3>
+    <div class="provide">
+        <div class="feature1">
+            <h3>Sponsored Content Creation</h3>
+            <div class="serviceimg1"></div>
+            <p>Partnering with businesses to craft engaging, advertisement-style blog posts<br>
+            that introduce their products in a relatable and informative way.</p>
+        </div>
+        <div class="feature2">
+            <h3>Consumer-Brand Connection</h3>
+            <div class="serviceimg2"></div>
+            <p>Acting as the bridge that links companies to consumers, we ensure that our audience<br>
+            gets access to trustworthy reviews, trends, and insights.</p>
+        </div>
+        <div class="feature3">
+            <h3>Diverse Categories</h3>
+            <div class="serviceimg3"></div>
+            <p>From beauty and health to travel and home appliances, our curated content spans across<br>
+            multiple categories, catering to the needs and interests of various audiences.</p>
+        </div>
+        <br><br><br><br>
+    </div>
+    <div class="blogbutton">
+        <ul>
+            <li><a href="{% url 'post' %}">Explore the Blog</a></li>
+        </ul>
+    </div>
+    <br>
+    <div class="inquirybutton">
+        <ul>
+            <li><a href="{% url 'partnership' %}">Inquiry Form</a></li>
+        </ul>
+    </div>
+    <br><br><br><br>
 </body>

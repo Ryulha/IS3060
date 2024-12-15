@@ -11,29 +11,109 @@
 </html>
 
 <body>
-    <div class="posttest">
-        <h1>All Posts</h1>
+    <div class="postbar">
+        <ul>
+            <li><a href="{% url 'post' %}">All</a></li>
+            <li><a>|</a></li>
+            <li><a href="{% url 'accomodation' %}">Accomodation</a></li>
+            <li><a>|</a></li>
+            <li><a href="{% url 'beauty' %}">Beauty</a></li>
+        </ul>
     </div>
-    <div class="datepost 1">
-        <h10>2024-11-28</h10>
+    <div class="title">
+        <h1>Blog</h1>
+        <h2>All</h2>
+        <div class="titleline"></div>
     </div>
-    <div class="post 1">
-        <h3>The Perfect Balance 
-            <br>of Comfort and Convenience</h3>
-        <h7>During my trip to Seoul, I stayed at Nine Tree Hotel. Its clean rooms, friendly service, 
-            <br>and proximity to major attractions truly stood out. Whether for business or leisure, this is a hotel you 
-            <br>can rely on.</h7>
+    <!--ninetreehotel post-->
+    <div class="postcontainer">
+        <div class="postbox">
+            <div class="postbox-image">
+                <a href="{% url 'ninetree' %}">
+                    <img src="{% static 'img/ninetreehotel.png'%}">
+                </a>
+            </div>
+            <div class="postbox-content">
+                <h3>Dec 10, 2024</h3>
+                <h4>The Perfect Balance of Comfort and Convenience</h4>
+                <div class= "postbox-content-desc">
+                    <a>Seoul, a city of vibrant culture, delicious cuisine, and bustling energy,
+                        was my recent travel destination, and choosing the right place to stay 
+                        was a crucial part of the experience. After some research, I decided on 
+                        Nine Tree Hotel, and I must say, it turned out...</a>
+                </div>
+                <div class= "divline"></div>
+                <div class= "reaction">
+                    <div class= "comment">
+                        <a>Comments</a>
+                    </div>
+                    <div class= "like">
+                        <input type="checkbox" id="heart1" class="heart-checkbox" />
+                        <label for="heart1" class="heart-icon"></label>
+                    </div>
+                </div>
+            </div>     
+        </div>
+    </div>  
+    <!--bhab post-->
+    <div class="postcontainer">
+        <div class="postbox">
+            <div class="postbox-image">
+                <a href="{% url 'bhab' %}">
+                    <img src="{% static 'img/bhabrev.png'%}">
+                </a>
+            </div>
+            <div class="postbox-content">
+                <h3>Dec 6, 2024</h3>
+                <h4>Glow Up Instantly: Slow Chaga Radiance Firming Serum That Transforms Your Skin!</h4>
+                <div class= "postbox-content-desc">
+                    <a>If you’re looking for a skincare product that blends the power of nature 
+                        with innovative formulation, the Slow Chaga Radiance Firming Face & Eye
+                        Serum by BHAB is a must-try. This multi-functional serum has earned a 
+                        permanent spot...</a>
+                </div>
+                <div class= "divline"></div>
+                <div class= "reaction">
+                    <div class= "comment">
+                        <a>Comments</a>
+                    </div>
+                    <div class= "like">
+                        <input type="checkbox" id="heart2" class="heart-checkbox" />
+                        <label for="heart2" class="heart-icon"></label>
+                    </div>
+                </div>
+            </div>
+        </div>       
     </div>
-    <br>
-    <br>
-    <br>
-
-    <div class="datepost 1">
-        <h10>2024-12-06</h10>
-    <div class="post 2">
-        <h3>Refresh Your Skin</h3>
-        <h7>Benton’s Aloe BHA Skin Toner and Snail Bee High Content Essence are packed with natural 
-            <br>ingredients to deeply hydrate and refresh your skin.</h7>
+    <!--sidmoolpost-->
+    <div class="postcontainer">
+        <div class="postbox">
+            <div class="postbox-image">
+                <a href="{% url 'sidmool' %}">
+                    <img src="{% static 'img/sidmoolrev.png'%}">
+                </a>
+            </div>
+            <div class="postbox-content">
+                <h3>Dec 4, 2024</h3>
+                <h4>Sidmool Green Tea Whitening Eye Cream - A Revitalizing Eye Care Essential
+                </h4>
+                <div class= "postbox-content-desc">
+                    <a>Here’s a product review for Sidmool Green Tea Whitening Eye Cream:
+                        Sidmool Green Tea Whitening Eye Cream - A Revitalizing Eye Care Essential
+                        I’ve been using the Sidmool Green Tea Whitening Eye Cream for a few weeks now, and...</a>
+                </div>
+                <div class= "divline"></div>
+                <div class= "reaction">
+                    <div class= "comment">
+                        <a>Comments</a>
+                    </div>
+                    <div class= "like">
+                        <input type="checkbox" id="heart3" class="heart-checkbox" />
+                        <label for="heart3" class="heart-icon"></label>
+                    </div>
+                </div>
+            </div>
+        </div>       
     </div>
 </body>
 

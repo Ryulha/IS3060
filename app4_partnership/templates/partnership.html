@@ -1,26 +1,56 @@
 {% include 'header.html' %}
 {% load static %}
-<link rel="stylesheet" href="{% static 'partnership.css' %}">
 
 <html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Partners-BrandBridge</title>
+        {% load static %}
+        <link rel="stylesheet" href="{% static 'partnership.css' %}">
     </head>
+    <body>
+        <div class="partnershipbox" style="background-image: url('/static/img/partnership.png');">
+             <h1>Partnerships</h1>
+        </div>
+        <div class ="partnerdescription">
+            <a>At Brand Bridge, we connect businesses and consumers by sharing partner products and offering exclusive discounts, events, and packages through collaborations that add value for all.</a>
+        </div>
+        <div class= "corpcontainer">
+            <div class= "corpfield">
+                <h2>Accomodation</h2>
+            </div>
+            <div class= "logocontainer">
+                <div class= "logobus">
+                    <img src="{% static 'img/ninetreelogo.png' %}">
+                    <div class="busname">
+                        <a> </a>
+                    </div>
+                </div>
+                <div class= "logobus">
+                    <img src="{% static 'img/mondrianlogo.png' %}">
+                    <div class="busname">
+                        <a> </a>
+                    </div>
+                </div>
+            </div>
+            <div class= "corpfield">
+                <h2>Beauty</h2>
+            </div>
+            <div class= "logocontainer">
+                <div class= "logobus">
+                    <img src="{% static 'img/sidmoollogo.png' %}">
+                    <div class="busname">
+                        <a> </a>
+                    </div>
+                </div>
+                <div class= "logobus">
+                    <img src="{% static 'img/bhablogo.png' %}">
+                    <div class="busname">
+                        <a> </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
 </html>
-
-<body>
-    <div class="partnershiptest">
-        <h1>Our Partners</h1>
-        <h5>At Brand Bridge, we connect businesses and consumers by sharing partner products 
-            <br>and offering exclusive discounts, events, and packages through collaborations that add value for all.</h5>
-    </div>
-    <div=class="travel accomodations">
-        <h3>Accomodations</h3>
-    </div>
-    <div=class="beauty products">
-        <h3>Beauty</h3>
-    </div>
-</body>
-

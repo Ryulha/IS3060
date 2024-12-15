@@ -26,21 +26,19 @@
             <div class = "line"></div>
             <form method="post">
                 {% csrf_token %}
-                <div class="form">
-                    <div class="wrapper">
-                        <label for="username">Username</label>
-                        <input type="text" placeholder="Enter Username">
-                    </div>
-                    <div class="wrapper">
-                        <label for="password">Password</label>
-                        <input type="password" placeholder="Enter Password">
-                    </div>
-                        <div class="loginwrapper">
-                        <button type="submit" class="loginbutton">Login</button>
-                    </div>
-                    <div class="signup">
-                        <h2>Don't have an account? <a href="/signup">Create an account</a>.</h2>
-                    </div>
+                <div class="wrapper">
+                    <label for="username">Username</label>
+                    <input type="text" placeholder="Enter Username">
+                </div>
+                <div class="wrapper">
+                    <label for="password">Password</label>
+                    <input type="password" placeholder="Enter Password">
+                </div>
+                    <div class="loginwrapper">
+                    <button type="submit" class="loginbutton">Login</button>
+                </div>
+                <div class="signup">
+                    <h2>Don't have an account? <a href="/signup">Create an account</a>.</h2>
                 </div>
             </form>
         </div>

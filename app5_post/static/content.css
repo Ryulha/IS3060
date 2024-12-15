@@ -1,0 +1,163 @@
+.html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+/*Post Categories*/
+.postbar {
+    position: absolute;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    width: 100%;
+    left: 0;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: rgb(110, 136, 154); 
+}
+
+.postbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding:0;
+    display: inline-flex;
+}
+
+.postbar ul li {
+    margin: 0px 40px;
+}
+
+.postbar ul li a {
+    display: inline-block;
+    color: white;
+    padding: 8px 2px;
+    text-decoration: none;
+    font-size: 13px;
+}
+/*post*/
+.title {
+    display: block;
+}
+
+.title h1 {
+    margin-top: 70px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 600;
+    color: black;
+}
+
+.titleline {
+    position: relative;
+    background-color: gray;
+    margin-left: 10%;
+    width: 79%;
+    height: 1px;
+}
+
+.title h2 {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+    color: gray;
+}
+/*post content*/
+.contentcontainer {
+    position: relative;
+    display: block;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    width: 80%;
+    height: auto;
+    margin-top: 20px;
+    margin-bottom: 100px;
+    margin-left: 10%;
+    background-color: transparent;
+}
+
+.content {
+    display: flexbox;
+    justify-content: center;
+    align-items: center;
+    width: 70%;
+    margin-left: 15%;
+}
+
+.content img {
+    max-width: 100%;
+    height: auto;
+}
+
+.content h3 {
+    text-align: left;
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.content h4 {
+    text-align: left;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+/*comment & like*/
+.reaction {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    max-width: 80%;
+    margin-left: 10%;
+}
+
+.comment {
+    align-content: left;
+    margin-left: 40px;
+    font-size: 18px;
+    font-weight: 400;
+    color: rgb(66, 66, 66);
+    transition: background-color 0.3s;
+}
+
+.comment:hover {
+    color: black;
+}
+
+.like {
+    align-content: right;
+    margin-right: 30px;
+    font-size: 20px;
+    color: rgb(66, 66, 66);
+}
+
+.heart-checkbox {
+    display: none;
+}
+
+.heart-icon {
+    cursor: pointer;
+    font-size: 30px; 
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    color: gray;  
+    transition: color 0.3s ease, transform 0.3s ease;  
+}
+
+.heart-icon::before {
+    content: "♡";
+    font-size: inherit;
+}
+
+.heart-checkbox:checked + .heart-icon::before {
+    content: "♥"; 
+    color: red;
+}
+
+.heart-icon:hover {
+    transform: scale(1.1); 
+}

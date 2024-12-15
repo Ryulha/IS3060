@@ -1,0 +1,71 @@
+{% include 'header.html' %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'content.css' %}">
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>All Posts-BrandBridge</title>
+    </head>
+</html>
+
+<body>
+    <div class="postbar">
+        <ul>
+            <li><a href="{% url 'post' %}">All</a></li>
+            <li><a>|</a></li>
+            <li><a href="{% url 'accomodation' %}">Accomodation</a></li>
+            <li><a>|</a></li>
+            <li><a href="{% url 'beauty' %}">Beauty</a></li>
+        </ul>
+    </div>
+    <div class="title">
+        <h1>Sidmool Green Tea Whitening Eye Cream - A Revitalizing Eye Care Essent</h1>
+        <h2>Decmeber 4, 2024</h2>
+        <div class="titleline"></div>
+    </div>
+    <div class= "contentcontainer">
+        <div class= "content">
+            <img src="{% static 'img/sidmoolrev.png' %}">
+            <h3>Sidmool Green Tea Whitening Eye Cream - A Revitalizing Eye Care Essential</h3>
+            <h4>I’ve been using the Sidmool Green Tea Whitening Eye Cream for a few weeks 
+                now, and it has quickly become one of my favorite skincare products. 
+                This eye cream promises to brighten and hydrate the delicate skin around 
+                the eyes, and I can confidently say it lives up to its claims.</h4>
+            <h3>Texture & Absorption</h3>
+            <h4>The texture of the cream is smooth and lightweight, making it easy to apply. 
+                It absorbs quickly without leaving any greasy residue, which is something 
+                I appreciate since I prefer my skincare to be light and non-greasy, 
+                especially for the eye area.</h4>
+            <h3>Hydration</h3>
+            <h4>One of the most notable benefits of this eye cream is how well it hydrates. 
+                The skin around my eyes tends to get dry, especially during colder months, 
+                but after using this cream, my under-eye area feels moisturized and 
+                nourished without any heaviness.</h4>
+            <h3>Brightening Effect</h3>
+            <h4>The brightening effect is subtle but noticeable over time. I noticed my 
+                under-eye circles looked less prominent, and the overall skin tone around 
+                my eyes appeared more even. While it might not be a drastic change overnight, 
+                with consistent use, I definitely saw improvement in the overall brightness 
+                of my eye area.</h4>
+            <h3>Final Thoughts</h3>
+            <h4>Overall, the Sidmool Green Tea Whitening Eye Cream is a wonderful addition 
+                to my skincare routine. It’s effective in providing hydration, brightening 
+                the skin, and reducing puffiness, all while being gentle and lightweight. 
+                If you’re looking for an eye cream that offers long-term benefits without 
+                being too heavy or oily, I highly recommend giving this one a try. It’s 
+                definitely worth the investment!</h4>
+        </div>
+        <div class="titleline"></div>
+        <div class= "reaction">
+            <div class= "comment">
+                <a>Comments</a>
+            </div>
+            <div class= "like">
+                <input type="checkbox" id="heart" class="heart-checkbox" />
+                <label for="heart" class="heart-icon"></label>
+            </div>
+        </div>
+    </div>
+</body>

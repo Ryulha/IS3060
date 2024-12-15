@@ -1,4 +1,179 @@
-.introtest {
-    font-size: 20px;
-    font-weight: 400;
+.html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
 }
+
+.introtitle {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1fr 2fr; 
+    background-color: black;
+    height: 70vh;
+} 
+.br1 {
+    background-color: black;
+    background-image: url('/static/img/whitelogo.png');
+    background-position: right;  
+    background-repeat: no-repeat;  
+    width: 300px;
+    height: auto;
+    margin-left: 150px ;
+}
+.br2 {
+    background-color: black;
+    padding: 60px;
+    color: white;
+}
+.br2 h2{
+    font-size: 80px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    text-align: left;
+}
+.br2 p{
+    font-size: 30px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    text-align: right;
+}
+
+/* Hello~ & Image */
+
+.greeting {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: white;
+    height: 70vh;
+    width: 80%; 
+    margin: 0 auto; 
+} 
+.Hello {
+    background-color: white;
+    padding: 70px;
+    color: black;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;
+    line-height: 1.5;
+}
+.helloimg {
+    background-color: white;
+    padding: 60px;
+    background-image: url('/static/img/CEO profile.png');
+    background-position: center; 
+    background-repeat: no-repeat;  
+}
+/* Mission Statement */
+.missionstatement {
+    background-color: rgb(238, 238, 238);
+    height: 60vh;
+    text-align: center;
+}
+.mission{
+    font-size: 40px;
+    font-family: "Roboto", sans-serif;
+}
+.statement p{
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 200;
+    line-height: 1.5;
+}
+
+/* provide */
+.provide {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 60vh;
+    width: 80%; 
+    margin: 0 auto; 
+}
+.services {
+    font-size: 40px;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+}
+
+.feature1 h3, .feature2 h3, .feature3 h3{
+    font-size: 24px;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+}
+.feature1 p, .feature2 p, .feature3 p{
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+}
+.serviceimg1, .serviceimg2, .serviceimg3 {
+    height: 30vh;
+}
+.serviceimg1 {
+    background-image: url('/static/img/serviceimg1.png');
+    align-items: center;
+    background-position: center;  
+    background-repeat: no-repeat;  
+}
+.serviceimg2 {
+    background-image: url('/static/img/serviceimg2.png');
+    align-items: center;
+    background-position: center;  
+    background-repeat: no-repeat; 
+}
+.serviceimg3 {
+    background-image: url('/static/img/serviceimg3.png');
+    align-items: center;
+    background-position: center;  
+    background-repeat: no-repeat;  
+}
+.blogbutton ul {
+    list-style-type: none; 
+    padding: 0; 
+    margin: 0; 
+}
+.blogbutton ul li a {
+    width: 200px; 
+    height: 50px; 
+    box-sizing: border-box; 
+    overflow: hidden;
+    background-color:black;
+    color: white;
+    padding: 12px 80px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background-color 0.3s ;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+}
+.blogbutton ul li a:hover{
+    background-color: #163E64;
+    text-decoration: none;
+}
+
+.inquirybutton ul {
+    list-style-type: none;
+    padding: 0; 
+    margin: 0; 
+}
+
+.inquirybutton ul li a {
+    width: 200px; 
+    height: 50px; 
+    box-sizing: border-box; 
+    overflow: hidden;
+    background-color:black;
+    color: white;
+    padding: 12px 90px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background-color 0.3s ;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+}
+.inquirybutton ul li a:hover{
+    background-color: gray;
+    text-decoration: none;
+}
+

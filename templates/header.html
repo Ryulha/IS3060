@@ -5,27 +5,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/static/header.css?{% now "U" %}/>
+    <link rel="stylesheet" href="{% static 'header.css' %}">
 </head>
 
 <body>
-<html>
-    <link rel="stylesheet" href="{% static 'header.css' %}">
-    
-    <div class ="bar">
-        <ul>
-            <a href="{% url 'landing' %}">Home</a>
-            <a href="{% url 'login' %}">Login</a>
-            <a href="{% url 'signup' %}">Sign Up</a>
-        </ul>
-        <div class="divline"></div>
+    <div class="headercontainer">
+        <div class="logo">
+            <a href= "{% url 'landing' %}">        
+                <img src= "{% static 'img/bb_logo.png' %}"> 
+            </a>
+            <div class="user">
+                <a href="{% url 'landing' %}">Home</a>
+                <a> | </a>
+                <a href="{% url 'login' %}">Login</a>
+                <a> | </a>
+                <a href="{% url 'signup' %}">Sign Up</a>
+            </div>
+        </div>
     </div>
 
-    <div class="logo">
-        <a href= "{% url 'landing' %}">        
-            <img src= "{% static 'img/bb_logo.png' %}"> 
-        </a>
-    </div>
 
     <nav>
         <div class="nav">
@@ -37,5 +35,6 @@
             </ul>
         </div>
     </nav>
-</html>
+    
 </body>
+</html>

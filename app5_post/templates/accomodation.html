@@ -1,0 +1,56 @@
+{% include 'header.html' %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'post.css' %}">
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>All Posts-BrandBridge</title>
+    </head>
+</html>
+
+<body>
+    <div class="postbar">
+        <ul>
+            <li><a href="{% url 'post' %}">All</a></li>
+            <li><a>|</a></li>
+            <li><a href="{% url 'accomodation' %}">Accomodation</a></li>
+            <li><a>|</a></li>
+            <li><a href="{% url 'beauty' %}">Beauty</a></li>
+        </ul>
+    </div>
+    <div class="title">
+        <h1>Blog</h1>
+        <h2>Accomodation</h2>
+        <div class="titleline"></div>
+    </div>
+    <!--ninetreehotel post-->
+    <div class="postcontainer">
+        <div class="postbox">
+            <div class="postbox-image">
+                <a href="{% url 'ninetree' %}">
+                    <img src="{% static 'img/ninetreehotel.png'%}">
+                </a>
+            </div>
+            <div class="postbox-content">
+                <h3>Dec 10, 2024</h3>
+                <h4>The Perfect Balance of Comfort and Convenience</h4>
+                <div class= "postbox-content-desc">
+                    <a>Seoul, a city of vibrant culture, delicious cuisine, and bustling energy, was my recent travel destination, and choosing the right place to stay was a crucial part of the experience. After some research, I decided on Nine Tree Hotel, and I must say, it turned out...</a>
+                </div>
+                <div class= "divline"></div>
+                <div class= "reaction">
+                    <div class= "comment">
+                        <a>Comments</a>
+                    </div>
+                    <div class= "like">
+                        <input type="checkbox" id="heart" class="heart-checkbox" />
+                        <label for="heart" class="heart-icon"></label>
+                    </div>
+                </div>
+            </div>
+        </div>       
+    </div>
+</body>
+

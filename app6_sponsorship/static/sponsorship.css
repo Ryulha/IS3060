@@ -1,4 +1,157 @@
-.sponsorhiptest {
-    font-size: 20px;
-    font-weight: 400;
+.html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
 }
+
+.title {
+    background-color: rgb(249, 249, 249);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start; 
+    width: 100%;
+    height: 70vh;
+    padding: 20px; 
+}
+.title h1{
+    text-align: left;
+    font-size: 60px;
+    margin-left: 10%;
+    font-family: "Roboto", sans-serif;
+    text-shadow: 2px 2px 1px darkgray;
+    color: black;
+    margin-left: 200px;
+    margin-top: 5%;
+}
+.title h3 {
+    font-family: "Roboto", sans-serif;
+    font-weight: 800;
+    font-size: 32px;
+    text-shadow: 2px 2px 1px darkgray;
+    color: black;
+    margin-left: 25%;
+}
+.intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    background-color: #fdfdff;
+    justify-content: top;
+    margin-top: 0;
+    padding: 0;
+    height: 35vh;
+}
+.Whoweare {
+    background-color: white;
+    padding: 70px;
+    color: #1f3443;
+    font-size: 32px;
+    font-family: "Roboto", sans-serif;
+    height: 10vh;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+}
+
+/*process*/
+.introcontents p {
+    background-color: white;
+    color: #1f3443;
+    padding: 70px;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Roboto", sans-serif;
+    height: 20vh;
+    margin-top: 0;
+    justify-items: center;
+    align-items: center;
+}
+.custom-line1 {
+    border: 1px;
+    border-top: 2px solid #aeafb2; 
+    width: 90%; 
+    margin: 50px; 
+}
+
+.AgreementProcess h3{
+    font-size: 40px;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+}
+.process {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    background-color:rgb(249, 249, 249);
+}
+.process1, .process2, .process3, .process4 {
+    font-size: 24px;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+    
+}
+.processimg {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.processimg1 {
+    background-color: white;
+    padding: 60px;
+    background-image: url('/static/img/document screening.png');
+    background-position: center; 
+    background-repeat: no-repeat;  
+}
+.processimg2 {
+    background-color: white;
+    padding: 100px;
+    background-image: url('/static/img/business examination.png');
+    background-position: center; 
+    background-repeat: no-repeat; 
+}
+.processimg3 {
+    background-color: white;
+    padding: 60px;
+    background-image: url('/static/img/contract.png');
+    background-position: center; 
+    background-repeat: no-repeat;  
+}
+.processimg4 {
+    background-color: white;
+    padding: 60px;
+    background-image: url('/static/img/assessment.png');
+    background-position: center;  
+    background-repeat: no-repeat;  
+}
+
+.Choose {
+    font-size: 40px;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+    margin-top: 10%;
+}
+.Form ul {
+    list-style-type: none; 
+    padding: 0; 
+    margin: 0; 
+    height: 20vh;
+}
+.Form ul li a {
+    width: 200px; 
+    height: 50px; 
+    box-sizing: border-box; 
+    overflow: hidden;
+    background-color:black;
+    color: white;
+    padding: 12px 90px;
+    margin-left: 40%;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background-color 0.3s ;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+}
+.Form ul li a:hover {
+    background-color: gray;
+    text-decoration: none;
+}
+
