@@ -45,7 +45,7 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     background-color: white;
-    height: 70vh;
+    height: 80vh;
     width: 80%; 
     margin: 0 auto; 
 } 
